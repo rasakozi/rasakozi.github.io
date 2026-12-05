@@ -1,0 +1,78 @@
+/* Mint palette, shared with the CV (primary #2a8c7e) */
+:root > * {
+  --md-primary-fg-color: #2a8c7e;
+  --md-primary-fg-color--light: #e6f6f3;
+  --md-primary-fg-color--dark: #19544c;
+  --md-accent-fg-color: #19544c;
+  --md-typeset-a-color: #2a8c7e;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #5cc2b3;
+  --md-accent-fg-color: #7fd6c9;
+}
+
+/* Home page hero */
+.hero h1 {
+  margin-bottom: 0.2em;
+  font-weight: 700;
+}
+
+.hero .tagline {
+  font-size: 1.15em;
+  color: var(--md-default-fg-color--light);
+  margin-top: 0;
+}
+
+/* Cards: mint edge on hover */
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid > .card:hover {
+  border-color: var(--md-primary-fg-color);
+}
+
+/* Small "role" line under page titles */
+.md-typeset .role {
+  color: var(--md-default-fg-color--light);
+  font-style: italic;
+  margin-top: -0.8em;
+}
+
+/* Four cards as a 2 x 2 grid on wide screens */
+@media screen and (min-width: 60em) {
+  .md-typeset .grid.cards.two-col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Header: mint band that fades out to the right, like the CV's sidebar.
+   Light mode only. */
+[data-md-color-scheme="default"] .md-header,
+[data-md-color-scheme="default"] .md-tabs {
+  background: linear-gradient(90deg, #d9f3f0 0%, #e6f6f3 45%, #f7fcfb 100%);
+  color: #19544c;
+}
+
+[data-md-color-scheme="default"] .md-tabs {
+  border-bottom: 1px solid #d9f3f0;
+}
+
+[data-md-color-scheme="default"] .md-tabs__link--active,
+[data-md-color-scheme="default"] .md-tabs__link:hover {
+  color: #2a8c7e;
+}
+
+/* Headings: page titles dark teal (like the name on the CV), sections teal */
+[data-md-color-scheme="default"] .md-typeset h1 {
+  color: #19544c;
+}
+
+[data-md-color-scheme="default"] .md-typeset h2,
+[data-md-color-scheme="default"] .md-typeset h3 {
+  color: #2a8c7e;
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  color: #4fb3a5;
+}
