@@ -26,7 +26,7 @@ hide:
 
     A docs-as-code site I built from scratch to replace a single Word-style document, and have written and maintained alone since 2024.
 
-    [:octicons-arrow-right-24: Case study](projects/onekey.md) · [docs.onekey.com](https://docs.onekey.com/)
+    [:octicons-arrow-right-24: Case study](projects/onekey.md)&emsp;[:octicons-arrow-up-right-24: Visit the docs](https://docs.onekey.com/){ target="_blank" rel="noopener" }
 
 -   :lucide-scan-line:{ .lg .middle } __Cognex In-Sight and DataMan__
 
