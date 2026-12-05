@@ -32,7 +32,7 @@ hide:
 
     ---
 
-    Hardware and software documentation for about 10 industrial camera and reader models, with assembly illustrations made in SolidWorks Composer.
+    Hardware and software documentation for industrial cameras and barcode readers, with assembly illustrations made in SolidWorks Composer.
 
     [:octicons-arrow-right-24: Case study](projects/cognex.md)
 
