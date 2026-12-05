@@ -1,8 +1,8 @@
 # ONEKEY documentation
 
-[Visit docs.onekey.com :lucide-external-link:](https://docs.onekey.com/){ .md-button .md-button--primary }
-
 ONEKEY is a cybersecurity platform for connected devices: it analyzes device firmware for components and vulnerabilities. I'm the sole author and maintainer of its documentation.
+
+[Visit docs.onekey.com :lucide-external-link:](https://docs.onekey.com/){ .md-button .md-button--primary }
 
 ## The starting point
 
