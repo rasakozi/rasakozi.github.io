@@ -7,7 +7,7 @@ hide:
 
 <div class="hero" markdown>
 
-# István Rása-Kozma
+# About me
 
 <p class="tagline">Technical writer creating clear, user-focused documentation for complex products – from a cybersecurity platform to industrial cameras. I build docs-as-code sites, write API documentation and UI text, and use AI to keep up with fast release cycles without compromising quality.</p>
 
