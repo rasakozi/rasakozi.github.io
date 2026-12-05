@@ -1,3 +1,8 @@
+---
+hide:
+  - navigation
+---
+
 # Toolkit
 
 ## Docs-as-code
