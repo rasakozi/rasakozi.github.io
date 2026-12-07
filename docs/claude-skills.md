@@ -9,23 +9,6 @@ I'm the only technical writer at ONEKEY, and the product ships often. To keep th
 
 The examples below come from test runs on an invented photo app, with mistakes planted on purpose.
 
-## Changelog
-
-The skill reads the merge requests and tickets in a release and drafts the changelog entry. A second skill then checks every entry against its issue and the code, so it names what the customer sees and leaves internal details out.
-
-<div class="ba" markdown>
-<div class="before" markdown>
-<span class="label">Draft</span>
-
-Fixed ExportService timeout in the PDF renderer when Puppeteer exceeds the 30s page limit on albums with more than 500 photos.
-</div>
-<div class="after" markdown>
-<span class="label">After review</span>
-
-Fixed PDF exports of albums with more than 500 photos timing out.
-</div>
-</div>
-
 ## Technical review
 
 Before a docs change goes out, this skill checks every UI label, setting, and value in it against the product code, and points to the line that proves each error. What it can't confirm, it lists as unverified instead of guessing.
@@ -61,6 +44,23 @@ In order to be able to share an album, you will first need to open it. Sharing i
 <span class="label">Suggested</span>
 
 Share an album with a link so people can see its photos without a Lumen account.
+</div>
+</div>
+
+## Changelog
+
+This skill reads the merge requests and tickets in a release and drafts the changelog entry. A second skill then checks every entry against its issue and the code, so it names what the customer sees and leaves internal details out.
+
+<div class="ba" markdown>
+<div class="before" markdown>
+<span class="label">Draft</span>
+
+Fixed ExportService timeout in the PDF renderer when Puppeteer exceeds the 30s page limit on albums with more than 500 photos.
+</div>
+<div class="after" markdown>
+<span class="label">After review</span>
+
+Fixed PDF exports of albums with more than 500 photos timing out.
 </div>
 </div>
 
