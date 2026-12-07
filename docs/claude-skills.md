@@ -7,9 +7,7 @@ hide:
 
 I'm the only technical writer at ONEKEY, and the product ships often. To keep the quality up without slowing down, I turned my own review habits into Claude skills: written instructions that Claude follows on every run.
 
-## The skills
-
-### Changelog
+## Changelog
 
 **The problem:** Merge request titles are written for developers, but the changelog is read by customers.
 
@@ -17,7 +15,7 @@ I'm the only technical writer at ONEKEY, and the product ships often. To keep th
 
 **A rule it enforces:** Name the effect the customer sees, not the fix. In fixes, follow the pattern "Fixed X doing Y".
 
-### Technical review
+## Technical review
 
 **The problem:** Docs drift away from the product: a button gets renamed, a field moves, an option is removed.
 
@@ -25,7 +23,7 @@ I'm the only technical writer at ONEKEY, and the product ships often. To keep th
 
 **A rule it enforces:** If it can't confirm a claim, it reports it as unverified instead of guessing.
 
-### Prose review
+## Prose review
 
 **The problem:** A new page should read like the pages around it.
 
