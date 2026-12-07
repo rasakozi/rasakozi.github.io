@@ -38,12 +38,16 @@ This skill reads the neighboring pages first, then suggests edits, each with its
 <div class="before" markdown>
 <span class="label">Draft</span>
 
-In order to be able to share an album, you will first need to open it. Sharing is a really powerful feature that basically allows you to let other people see your photos without them needing an account.
+**Sharing albums with other people**
+
+1. Open the album you would like to share.
 </div>
 <div class="after" markdown>
 <span class="label">Suggested</span>
 
-Share an album with a link so people can see its photos without a Lumen account.
+**Share an album**
+
+1. Open the album.
 </div>
 </div>
 
