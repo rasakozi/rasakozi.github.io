@@ -51,6 +51,7 @@
 /* Claude skills page: before/after pairs, side by side on wide screens */
 .md-typeset .ba {
   display: grid;
+  grid-auto-rows: 1fr;
   gap: 0.6rem;
 }
 
@@ -171,8 +172,15 @@
   color: #4fb3a5;
 }
 
-/* Ellipsis line marking that a before/after excerpt continues */
-.md-typeset .ba .ba-more {
+/* Ellipsis in the numbered-list column, marking that the excerpt continues */
+.md-typeset .ba ol.ba-more {
+  margin-top: 0;
+}
+
+.md-typeset .ba ol.ba-more li {
+  list-style-type: "…";
+}
+
+.md-typeset .ba ol.ba-more li::marker {
   color: var(--md-default-fg-color--light);
-  margin-top: -0.2rem;
 }

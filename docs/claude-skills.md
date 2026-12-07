@@ -42,7 +42,7 @@ This skill reads the neighboring pages first, then suggests edits, each with its
 
 1. Open the album you would like to share.
 
-<p class="ba-more">…</p>
+<ol class="ba-more" start="2"><li>&nbsp;</li></ol>
 </div>
 <div class="after" markdown>
 <span class="label">Suggested</span>
@@ -51,7 +51,7 @@ This skill reads the neighboring pages first, then suggests edits, each with its
 
 1. Open the album.
 
-<p class="ba-more">…</p>
+<ol class="ba-more" start="2"><li>&nbsp;</li></ol>
 </div>
 </div>
 
