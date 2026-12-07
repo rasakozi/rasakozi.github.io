@@ -11,6 +11,7 @@ Cognex makes machine vision products for factories and warehouses, including In-
 - **Made assembly illustrations.** I turned engineers' CAD models into illustrations in SolidWorks Composer, adding arrows and other visual cues, and created layout graphics.
 - **Reworded UI text** for clarity, and edited other writers' documentation.
 - **Worked across formats**: reference manuals, quick reference guides, software help, and help text shown inside the product.
+- **Reused content with MadCap Flare.** The DM280 and DM282 share one Flare project, and I used condition tags to control what appears in each model's documentation.
 - **Created and updated internal style guides** for writing and 3D visuals.
 
 ## Work examples

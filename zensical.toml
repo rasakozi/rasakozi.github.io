@@ -12,7 +12,7 @@ nav = [
     { "ONEKEY" = "projects/onekey.md" },
     { "Cognex" = "projects/cognex.md" },
   ] },
-  { "Toolkit" = "toolkit.md" },
+  { "Claude skills" = "claude-skills.md" },
 ]
 
 [project.theme]
