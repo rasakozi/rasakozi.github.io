@@ -7,13 +7,6 @@ hide:
 
 I'm the only technical writer at ONEKEY, and the product ships often. To keep the quality up without slowing down, I turned my own review habits into Claude skills: written instructions that Claude follows on every run.
 
-## How they fit into a release
-
-1. Draft the changelog.
-2. Review each changelog entry.
-3. Check doc changes for technical accuracy.
-4. Review the prose.
-
 ## The skills
 
 ### Changelog
