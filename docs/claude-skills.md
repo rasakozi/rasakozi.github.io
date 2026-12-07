@@ -7,42 +7,62 @@ hide:
 
 I'm the only technical writer at ONEKEY, and the product ships often. To keep the quality up without slowing down, I turned my own review habits into Claude skills: written instructions that Claude follows on every run.
 
+The examples below come from test runs. I ran each skill on an invented photo app with mistakes planted on purpose, and each skill caught every one.
+
 ## Changelog
 
-**The problem:** Merge request titles are written for developers, but the changelog is read by customers.
+The skill reads the merge requests and tickets in a release and drafts the changelog entry. A second skill then checks every entry against its issue and the code, so it names what the customer sees and leaves internal details out.
 
-**What it does:** Drafts the release entry from the merged merge requests, then hands it to a review skill that checks each entry against its issue and the code, including the exact labels customers see on screen.
+<div class="ba" markdown>
+<div class="before" markdown>
+<span class="label">Draft</span>
 
-**A rule it enforces:** Name the effect the customer sees, not the fix. In fixes, follow the pattern "Fixed X doing Y".
+Fixed ExportService timeout in the PDF renderer when Puppeteer exceeds the 30s page limit on albums with more than 500 photos.
+</div>
+<div class="after" markdown>
+<span class="label">After review</span>
+
+Fixed PDF exports of albums with more than 500 photos timing out.
+</div>
+</div>
 
 ## Technical review
 
-**The problem:** Docs drift away from the product: a button gets renamed, a field moves, an option is removed.
+Before a docs change goes out, this skill checks every UI label, setting, and value in it against the product code, and points to the line that proves each error. What it can't confirm, it lists as unverified instead of guessing.
 
-**What it does:** Checks every UI label, API name, and query field in a docs change against the product code, and points to where it found each one.
+<div class="ba" markdown>
+<div class="before" markdown>
+<span class="label">In the docs</span>
 
-**A rule it enforces:** If it can't confirm a claim, it reports it as unverified instead of guessing.
+Click **Share** → **Share link**.
+
+Links expire after 7 days.
+</div>
+<div class="after" markdown>
+<span class="label">Corrected from the code</span>
+
+Click **Share** → **Copy link**.
+
+Links expire after 30 days.
+</div>
+</div>
 
 ## Prose review
 
-**The problem:** A new page should read like the pages around it.
+This skill reads the neighboring pages first, then suggests edits, each with its reason, so a new page matches their tone and structure. A separate version does the same for the What's new page.
 
-**What it does:** Compares a change with similar pages for clarity, tone, and structure, and suggests each edit with its reason. A separate version reviews the What's new page, which follows its own pattern.
+<div class="ba" markdown>
+<div class="before" markdown>
+<span class="label">Draft</span>
 
-**A rule it enforces:** Never re-add content I've deleted.
+In order to be able to share an album, you will first need to open it. Sharing is a really powerful feature that basically allows you to let other people see your photos without them needing an account.
+</div>
+<div class="after" markdown>
+<span class="label">Suggested</span>
 
-## An example
-
-!!! example "Illustrative example: an invented product, reviewed by the real skill"
-
-    I wrote a changelog for an invented photo-library app, with entries that break the rules on purpose, and ran the changelog review skill on it. It caught every planted mistake. Two of its fixes:
-
-    | Draft | After review |
-    |---|---|
-    | Fixed ExportService timeout in the PDF renderer when Puppeteer exceeds the 30s page limit on albums with more than 500 photos. | Fixed PDF exports of albums with more than 500 photos timing out. |
-    | You can now search again without a crash. | Fixed **Search** crashing when *&lt;trigger from the issue&gt;*. |
-
-    In the second case, the skill couldn't read the issue, so it left a placeholder and asked for the trigger instead of making one up.
+Share an album with a link so people can see its photos without a Lumen account.
+</div>
+</div>
 
 ## What stays with me
 

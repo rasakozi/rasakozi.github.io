@@ -48,6 +48,49 @@
   border-radius: 0.3rem;
 }
 
+/* Claude skills page: before/after pairs, side by side on wide screens */
+.md-typeset .ba {
+  display: grid;
+  gap: 0.6rem;
+}
+
+@media screen and (min-width: 60em) {
+  .md-typeset .ba {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.md-typeset .ba > div {
+  border-radius: 0.3rem;
+  padding: 0.6rem 0.8rem;
+}
+
+.md-typeset .ba .before {
+  background: rgba(200, 60, 60, 0.08);
+  border: 1px solid rgba(200, 60, 60, 0.25);
+}
+
+.md-typeset .ba .after {
+  background: var(--md-primary-fg-color--light);
+  border: 1px solid var(--md-primary-fg-color);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .ba .after {
+  background: rgba(79, 179, 165, 0.12);
+}
+
+.md-typeset .ba .label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.7;
+}
+
+.md-typeset .ba p {
+  margin: 0.2rem 0 0;
+}
+
 /* "What I do": borderless rows with a tinted icon, 2 x 2 on wide screens */
 .md-typeset .skill-rows {
   display: grid;
