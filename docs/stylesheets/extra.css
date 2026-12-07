@@ -80,16 +80,12 @@
   background: rgba(79, 179, 165, 0.12);
 }
 
-.md-typeset .ba .label {
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  opacity: 0.7;
-}
-
 .md-typeset .ba p {
   margin: 0.2rem 0 0;
+}
+
+.md-typeset .ba > div > :first-child {
+  margin-top: 0;
 }
 
 /* "What I do": borderless rows with a tinted icon, 2 x 2 on wide screens */
@@ -180,10 +176,4 @@
 
 .md-typeset .ba li.ba-more::marker {
   color: var(--md-default-fg-color--light);
-}
-
-/* Pull the box label (Draft, In the docs...) up to the top edge */
-.md-typeset .ba > div > p:first-child {
-  margin-top: 0;
-  line-height: 1.2;
 }

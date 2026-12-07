@@ -15,15 +15,11 @@ Before a docs change goes out, this skill checks every UI label, setting, and va
 
 <div class="ba" markdown>
 <div class="before" markdown>
-<span class="label">In the docs</span>
-
 Click **Share** → **Share link**.
 
 Links expire after 7 days.
 </div>
 <div class="after" markdown>
-<span class="label">Corrected from the code</span>
-
 Click **Share** → **Copy link**.
 
 Links expire after 30 days.
@@ -32,19 +28,15 @@ Links expire after 30 days.
 
 ## Prose review
 
-This skill reads the neighboring pages first, then suggests edits, each with its reason, so a new page matches their tone and structure. A separate version does the same for the What's new page.
+This skill reads the neighboring pages first, then suggests edits, each with its reason, so a new page matches their tone and structure.
 
 <div class="ba" markdown>
 <div class="before" markdown>
-<span class="label">Draft</span>
-
 **Sharing albums with other people**
 
 <ol><li>Open the album you would like to share.</li><li class="ba-more"></li></ol>
 </div>
 <div class="after" markdown>
-<span class="label">Suggested</span>
-
 **Share an album**
 
 <ol><li>Open the album.</li><li class="ba-more"></li></ol>
@@ -57,13 +49,9 @@ This skill reads the merge requests and tickets in a release and drafts the chan
 
 <div class="ba" markdown>
 <div class="before" markdown>
-<span class="label">Draft</span>
-
 Fixed ExportService timeout in the PDF renderer when Puppeteer exceeds the 30s page limit on albums with more than 500 photos.
 </div>
 <div class="after" markdown>
-<span class="label">After review</span>
-
 Fixed PDF exports of albums with more than 500 photos timing out.
 </div>
 </div>
