@@ -9,10 +9,8 @@ extra_css = ["stylesheets/extra.css"]
 nav = [
   { "Home" = "index.md" },
   { "Projects" = [
-    "projects/index.md",
-    { "ONEKEY documentation" = "projects/onekey.md" },
+    { "ONEKEY" = "projects/onekey.md" },
     { "Cognex" = "projects/cognex.md" },
-    { "Earlier work" = "projects/earlier.md" },
   ] },
   { "Toolkit" = "toolkit.md" },
 ]
