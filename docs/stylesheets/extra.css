@@ -34,14 +34,65 @@
 .md-typeset .role {
   color: var(--md-default-fg-color--light);
   font-style: italic;
-  margin-top: -0.8em;
+  margin-top: -2em;
 }
 
-/* Four cards as a 2 x 2 grid on wide screens */
+/* Screenshots in project cards: same size in both cards, cropped from the top left */
+.md-typeset .card-shot {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top left;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.3rem;
+}
+
+/* "What I do": borderless rows with a tinted icon, 2 x 2 on wide screens */
+.md-typeset .skill-rows {
+  display: grid;
+  gap: 1.2rem 2rem;
+}
+
 @media screen and (min-width: 60em) {
-  .md-typeset .grid.cards.two-col {
+  .md-typeset .skill-rows {
     grid-template-columns: repeat(2, 1fr);
   }
+}
+
+.md-typeset .skill-row {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr;
+  gap: 0 0.9rem;
+  align-items: start;
+}
+
+.md-typeset .skill-row .twemoji {
+  width: 2.6rem;
+  height: 2.6rem;
+  padding: 0.55rem;
+  border-radius: 0.6rem;
+  background: var(--md-primary-fg-color--light);
+  color: var(--md-primary-fg-color);
+}
+
+.md-typeset .skill-row .twemoji svg {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .skill-row .twemoji {
+  background: rgba(79, 179, 165, 0.15);
+}
+
+.md-typeset .skill-row p {
+  margin: 0;
+}
+
+.md-typeset .skill-row strong {
+  display: block;
+  margin-bottom: 0.15rem;
 }
 
 /* Header: mint band that fades out to the right, like the CV's sidebar.

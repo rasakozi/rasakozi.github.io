@@ -9,7 +9,7 @@ hide:
 
 # About me
 
-<p class="tagline">Technical writer creating clear, user-focused documentation for complex products – from a cybersecurity platform to industrial cameras. I build docs-as-code sites, write API documentation and UI text, and use AI to keep up with fast release cycles without compromising quality.</p>
+<p class="tagline">Technical writer creating clear, user-focused documentation for complex products – from cybersecurity software to industrial cameras. I build docs-as-code sites, document APIs, write UI text, and use AI to keep up with fast release cycles without compromising quality.</p>
 
 [Download CV (PDF)](assets/Istvan_Rasa-Kozma_Technical_Writer_CV.pdf){ .md-button .md-button--primary target="_blank" rel="noopener" }
 [LinkedIn :fontawesome-brands-linkedin:](https://www.linkedin.com/in/istvan-rasa-kozma-8276b496/){ .md-button target="_blank" rel="noopener" }
@@ -24,7 +24,9 @@ hide:
 
     ---
 
-    A docs-as-code site I built from scratch to replace a single Word-style document, and have written and maintained alone since 2024.
+    ![Component detection page in the ONEKEY documentation](assets/onekey-highlight.png){ .card-shot loading=lazy }
+
+    A docs-as-code site I built from scratch to replace a single Word-style document. I've been its sole writer and maintainer since 2024.
 
     [:octicons-arrow-right-24: Case study](projects/onekey.md)&emsp;[:octicons-arrow-up-right-24: Visit the docs](https://docs.onekey.com/){ target="_blank" rel="noopener" }
 
@@ -32,40 +34,52 @@ hide:
 
     ---
 
+    ![Read Tool page in the Cognex In-Sight EasyBuilder help](assets/cognex-highlight.png){ .card-shot loading=lazy }
+
     Hardware and software documentation for industrial cameras and barcode readers, with assembly illustrations made in SolidWorks Composer.
 
-    [:octicons-arrow-right-24: Case study](projects/cognex.md)
+    [:octicons-arrow-right-24: Case study](projects/cognex.md)&emsp;[:octicons-arrow-up-right-24: Read a page I wrote](https://docs.cognex.com/is2d_2230/web/EN/InSight_EZ/Content/Topics/EZB/read_tool.htm){ target="_blank" rel="noopener" }
 
 </div>
 
 ## What I do
 
-<div class="grid cards two-col" markdown>
+<div class="skill-rows" markdown>
 
--   :lucide-git-branch:{ .lg .middle } __Docs-as-code__
+<div class="skill-row" markdown>
+:lucide-git-branch:
 
-    ---
+<div markdown>
+**Docs-as-code**
+Markdown, MkDocs, Git, and GitLab: docs that ship through the same review process as the code.
+</div>
+</div>
 
-    Markdown, MkDocs, Git, and GitLab: docs that ship through the same review process as the code.
+<div class="skill-row" markdown>
+:lucide-braces:
 
--   :lucide-braces:{ .lg .middle } __API documentation__
+<div markdown>
+**API documentation**
+REST and GraphQL APIs, including how to use them in CI/CD pipelines.
+</div>
+</div>
 
-    ---
+<div class="skill-row" markdown>
+:lucide-mouse-pointer-click:
 
-    REST and GraphQL APIs.
+<div markdown>
+**UX writing**
+Labels, tooltips, and error messages that help users right where they are, with the docs there for the deeper questions.
+</div>
+</div>
 
--   :lucide-mouse-pointer-click:{ .lg .middle } __UX writing__
+<div class="skill-row" markdown>
+:lucide-sparkles:
 
-    ---
-
-    Labels, tooltips, and error messages that help users right where they are, with the docs there for the deeper questions.
-
--   :lucide-sparkles:{ .lg .middle } __AI-assisted writing__
-
-    ---
-
-    Claude skills I build for editing, accuracy checks, and changelog drafts.
-
-    [:octicons-arrow-right-24: My toolkit](toolkit.md)
+<div markdown>
+**AI-assisted writing**
+Claude skills I build for editing, accuracy checks, and changelog drafts. [How the skills work](toolkit.md#claude)
+</div>
+</div>
 
 </div>
