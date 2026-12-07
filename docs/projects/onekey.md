@@ -1,35 +1,34 @@
 # ONEKEY documentation
 
-ONEKEY is a cybersecurity platform for connected devices: it analyzes device firmware for components and vulnerabilities. I'm the sole author and maintainer of its documentation.
+<p class="role">Built with MkDocs (Material)</p>
 
-[Visit docs.onekey.com :lucide-external-link:](https://docs.onekey.com/){ .md-button .md-button--primary }
+ONEKEY is a cybersecurity platform that analyzes the firmware of connected devices, identifying the software components inside and their known vulnerabilities. I'm the sole author and maintainer of its documentation.
+
+[Visit the ONEKEY docs :lucide-external-link:](https://docs.onekey.com/){ .md-button .md-button--primary target="_blank" rel="noopener" }
 
 ## The starting point
 
-When I joined, the documentation was a single Word-style document. It was hard to search, hard to link to, and hard to keep in step with a product that ships often.
+When I joined, the documentation was a single Word-style document. It was hard to search, hard to link to, and hard to keep up to date with a product that ships often.
 
-## What I did
+## First steps
 
 - **Rebuilt the docs as a docs-as-code site.** I moved the content to Markdown in Git, published with MkDocs (Material), and set up the structure from scratch.
-- **Documented the whole product for technical users**, including:
-    - firmware extraction
-    - SBOM and component management
-    - vulnerability management
-    - CI/CD integration
-    - REST and GraphQL APIs
-    - ONEKEY Query Language
-- **Write the changelog and the What's new page** for every release.
-- **Write or refine UI text**, such as labels, tooltips, and error messages.
-- **Give marketing technical feedback** on their material.
+- **Audited the existing docs.** I compared them with the product and talked to developers and product managers to find the features and workflows they didn't cover.
+- **Turned the gaps into a prioritized backlog**, and worked through it while rewriting the existing content.
 
-## How I find out what to document
+The result covers the whole platform, including:
 
-I follow standups and feature planning meetings, read GitLab tickets, and work directly with the developers to understand what changed and why it matters to users.
+- firmware extraction
+- SBOM and component management
+- vulnerability management
+- CI/CD integration
+- REST and GraphQL APIs
+- ONEKEY Query Language
 
-## Keeping up with releases
+## Keeping the docs up to date
 
-I build and maintain Claude skills that help me edit prose, check documentation updates for technical accuracy, and draft the changelog. They speed up the routine parts so I can spend the time on structure and on talking to developers. See [Toolkit](../toolkit.md).
+- **Document new features from planning to release.** For bigger features, I join the planning meeting one to two months ahead and ask questions until I understand the idea and how it will help customers. I then follow the tickets, and start writing when the frontend work reaches review.
+- **Write the changelog and the [What's new](https://docs.onekey.com/whats-new/release/){ target="_blank" rel="noopener" } page for every release.** I draft the changelog from the merged merge requests, then check each entry against its issue so it describes what customers actually see.
+- **Improve UI text wherever I find it.** I fix unclear labels and messages I spot while using the platform, pick up tickets the team opens for them, and help developers when they're unsure how to word something.
 
-## Tools
-
-MkDocs (Material) · Markdown · Git · GitLab · VS Code · Claude
+[Claude skills](../toolkit.md#claude) I built handle the routine checks: reviewing prose against the style guide, comparing doc changes with the product code, and drafting the changelog.
