@@ -181,3 +181,9 @@
 .md-typeset .ba li.ba-more::marker {
   color: var(--md-default-fg-color--light);
 }
+
+/* Pull the box label (Draft, In the docs...) up to the top edge */
+.md-typeset .ba > div > p:first-child {
+  margin-top: 0;
+  line-height: 1.2;
+}
