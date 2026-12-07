@@ -172,15 +172,12 @@
   color: #4fb3a5;
 }
 
-/* Ellipsis in the numbered-list column, marking that the excerpt continues */
-.md-typeset .ba ol.ba-more {
-  margin-top: 0;
+/* Ellipsis in place of the next step number, marking that the excerpt continues */
+.md-typeset .ba li.ba-more {
+  list-style-type: "… ";
+  min-height: 1.6em;
 }
 
-.md-typeset .ba ol.ba-more li {
-  list-style-type: "…";
-}
-
-.md-typeset .ba ol.ba-more li::marker {
+.md-typeset .ba li.ba-more::marker {
   color: var(--md-default-fg-color--light);
 }

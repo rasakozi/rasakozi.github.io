@@ -40,18 +40,14 @@ This skill reads the neighboring pages first, then suggests edits, each with its
 
 **Sharing albums with other people**
 
-1. Open the album you would like to share.
-
-<ol class="ba-more" start="2"><li>&nbsp;</li></ol>
+<ol><li>Open the album you would like to share.</li><li class="ba-more"></li></ol>
 </div>
 <div class="after" markdown>
 <span class="label">Suggested</span>
 
 **Share an album**
 
-1. Open the album.
-
-<ol class="ba-more" start="2"><li>&nbsp;</li></ol>
+<ol><li>Open the album.</li><li class="ba-more"></li></ol>
 </div>
 </div>
 
