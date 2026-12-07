@@ -41,6 +41,8 @@ This skill reads the neighboring pages first, then suggests edits, each with its
 **Sharing albums with other people**
 
 1. Open the album you would like to share.
+
+<p class="ba-more">…</p>
 </div>
 <div class="after" markdown>
 <span class="label">Suggested</span>
@@ -48,6 +50,8 @@ This skill reads the neighboring pages first, then suggests edits, each with its
 **Share an album**
 
 1. Open the album.
+
+<p class="ba-more">…</p>
 </div>
 </div>
 

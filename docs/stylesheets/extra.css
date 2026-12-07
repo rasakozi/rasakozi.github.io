@@ -170,3 +170,9 @@
 [data-md-color-scheme="slate"] .md-typeset h3 {
   color: #4fb3a5;
 }
+
+/* Ellipsis line marking that a before/after excerpt continues */
+.md-typeset .ba .ba-more {
+  color: var(--md-default-fg-color--light);
+  margin-top: -0.2rem;
+}
