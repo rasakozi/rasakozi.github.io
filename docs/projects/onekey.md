@@ -31,4 +31,4 @@ The result covers the whole platform, including:
 - **Write the changelog and the [What's new](https://docs.onekey.com/whats-new/release/){ target="_blank" rel="noopener" } page for every release.** I draft the changelog from the merged merge requests, then check each entry against its issue so it describes what customers actually see.
 - **Improve UI text wherever I find it.** I fix unclear labels and messages I spot while using the platform, pick up tickets the team opens for them, and help developers when they're unsure how to word something.
 
-[Claude skills](../claude-skills.md) I built handle the routine checks: reviewing prose against the style guide, comparing doc changes with the product code, and drafting the changelog.
+[Claude skills](../claude-skills.md) I built handle the routine work: drafting the changelog, comparing doc changes with the product code, and reviewing prose against similar pages.

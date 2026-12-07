@@ -9,12 +9,10 @@ I'm the only technical writer at ONEKEY, and the product ships often. To keep th
 
 ## How they fit into a release
 
-1. **Draft the changelog** from the merged merge requests.
-2. **Review each changelog entry** against its issue and the product code.
-3. **Check doc changes for technical accuracy** against the product code.
-4. **Review the prose** for tone and consistency, with a separate check for the What's new page.
-
-I read every result and decide what to keep.
+1. Draft the changelog.
+2. Review each changelog entry.
+3. Check doc changes for technical accuracy.
+4. Review the prose.
 
 ## The skills
 
@@ -57,4 +55,4 @@ I read every result and decide what to keep.
 
 ## What stays with me
 
-The skills flag problems; I decide what to change. They don't write the docs, and they can't tell whether a page answers the question a customer actually has. Structure, talking to developers, and making sure the prose flows naturally are still my job.
+The skills draft and flag; I review every change before it ships. They can't tell whether a page answers the question a customer actually has. Structure, talking to developers, and making sure the prose flows naturally are still my job.
