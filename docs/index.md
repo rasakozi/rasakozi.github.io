@@ -78,7 +78,7 @@ Labels, tooltips, and error messages that help users right where they are, with 
 
 <div markdown>
 **AI-assisted writing**
-Claude skills I build for editing, accuracy checks, and changelog drafts. [How the skills work](claude-skills.md)
+Claude skills I build for editing, accuracy checks, and changelog drafts. [How the skills work](ai-workflows.md)
 </div>
 </div>
 

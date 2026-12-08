@@ -48,7 +48,7 @@
   border-radius: 0.3rem;
 }
 
-/* Claude skills page: before/after pairs, side by side on wide screens */
+/* AI workflows page: before/after pairs, side by side on wide screens */
 .md-typeset .ba {
   display: grid;
   grid-auto-rows: 1fr;
