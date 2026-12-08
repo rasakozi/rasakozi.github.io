@@ -5,7 +5,7 @@ hide:
 
 # AI workflows
 
-I'm the only technical writer at ONEKEY, and the product ships often. To keep the quality up without slowing down, I turned my own review habits into Claude skills: written instructions that Claude follows on every run.
+I'm the only technical writer at ONEKEY, and the product ships often. To keep the quality up without slowing down, I turned my own review habits into **Claude skills**: written instructions that Claude follows on every run.
 
 The examples below come from test runs on an invented photo app, with mistakes planted on purpose.
 
