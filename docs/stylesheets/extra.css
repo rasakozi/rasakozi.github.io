@@ -177,19 +177,3 @@
 .md-typeset .ba li.ba-more::marker {
   color: var(--md-default-fg-color--light);
 }
-
-/* Collapsible full before/after: plain container, so the red and green boxes keep their colors */
-.md-typeset details.ba-full {
-  background: transparent;
-  border: 1px solid var(--md-default-fg-color--lightest);
-  box-shadow: none;
-  font-size: inherit;
-}
-.md-typeset details.ba-full > summary {
-  background: transparent;
-  padding-left: 0.8rem;
-  font-weight: 600;
-}
-.md-typeset details.ba-full > summary::before {
-  display: none;
-}
