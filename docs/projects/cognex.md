@@ -2,17 +2,7 @@
 
 <p class="role">Built with MadCap Flare</p>
 
-Cognex makes machine vision products for factories and warehouses, including In-Sight vision systems and DataMan barcode readers. As part of the documentation team, I wrote and maintained their hardware and software documentation.
-
-<!-- TODO: add links to the public In-Sight and DataMan manuals and say which parts are mine -->
-
-## What I did
-
-- **Made assembly illustrations.** I turned engineers' CAD models into illustrations in SolidWorks Composer, adding arrows and other visual cues, and created layout graphics.
-- **Reworded UI text** for clarity, and edited other writers' documentation.
-- **Worked across formats**: reference manuals, quick reference guides, software help, and help text shown inside the product.
-- **Reused content with MadCap Flare.** The DM280 and DM282 share one Flare project, and I used condition tags to control what appears in each model's documentation.
-- **Created and updated internal style guides** for writing and 3D visuals.
+Cognex makes machine vision products for factories and warehouses, including In-Sight vision systems and DataMan barcode readers. From 2022 to 2024, as part of the documentation team, I wrote and maintained the documentation for a dozen In-Sight and DataMan hardware models and the software that runs them, such as In-Sight EasyBuilder, the In-Sight spreadsheet, and the DataMan Setup Tool.
 
 ## Work examples
 
@@ -33,9 +23,9 @@ In-Sight 22.3.0 brought edge learning OCR to EasyBuilder: a new Read tool that r
 The DataMan 580 is a fixed-mount barcode reader. Customers mount it with one of two brackets, and I wrote the assembly instructions for both:
 
 - **Wrote a procedure for each bracket**, pivot and flat, with numbered steps down to washer order and hex key size.
-- **Illustrated every step**, using the engineering drawings as reference.
+- **Illustrated every step in SolidWorks Composer**, drawing my own lines and callouts on top of the engineering drawings.
 - **Wrote it once, published it twice.** The same topics appear in both the quick reference guide and the full reference manual.
 
-The relevant parts are on pages 19–25.
-
 [Read the DM580 Quick Reference (PDF) :lucide-external-link:](https://docs.cognex.com/dmst_2310/EN/DM580_Quick_Reference.pdf#page=19){ .md-button .md-button--primary target="_blank" rel="noopener" }
+
+The relevant parts are on pages 19–25.

@@ -13,10 +13,10 @@ When I joined, the documentation was a single Word-style document. It was hard t
 ## First steps
 
 - **Rebuilt the docs as a docs-as-code site.** I moved the content to Markdown in Git, published with MkDocs (Material), and set up the structure from scratch.
-- **Audited the existing docs.** I compared them with the product and talked to developers and product managers to find the features and workflows they didn't cover.
-- **Turned the gaps into a prioritized backlog**, and worked through it while rewriting the existing content.
+- **Audited the existing docs.** I compared them with the product and talked to developers and product managers to find the features and workflows the docs didn't cover.
+- **Turned the gaps into a prioritized backlog**, and worked through it while also rewriting the existing content.
 
-The result covers the whole platform, including:
+The result covers the whole platform now, including:
 
 - firmware extraction
 - SBOM and component management
@@ -27,8 +27,6 @@ The result covers the whole platform, including:
 
 ## Keeping the docs up to date
 
-- **Document new features from planning to release.** For bigger features, I join the planning meeting one to two months ahead and ask questions until I understand the idea and how it will help customers. I then follow the tickets, and start writing when the frontend work reaches review.
-- **Write the changelog and the [What's new](https://docs.onekey.com/whats-new/release/){ target="_blank" rel="noopener" } page for every release.** I draft the changelog from the merged merge requests, then check each entry against its issue so it describes what customers actually see.
-- **Improve UI text wherever I find it.** I fix unclear labels and messages I spot while using the platform, pick up tickets the team opens for them, and help developers when they're unsure how to word something.
-
-[Claude skills](../ai-workflows.md) I built handle the routine work: drafting the changelog, comparing doc changes with the product code, and reviewing prose against similar pages.
+- **Documenting new features from planning to release.** For bigger features, I join the planning meeting one to two months ahead and ask questions until I understand how the feature will help customers. I then keep an eye on the dev tickets, and start writing when the frontend work reaches review.
+- **Handling the other writing around each release.** I write the changelog and the [What's new](https://docs.onekey.com/whats-new/release/){ target="_blank" rel="noopener" } page, with a [Claude skill](../ai-workflows.md) drafting the changelog and me rewriting each entry so the customers are in focus. I also fix unclear UI labels and messages flagged by the team in the product itself.
+- **Catching smaller changes.** Writing the changelog means I see every change in a release, including small ones nobody opened a docs ticket for. I document the quick ones right away in bulk and add the rest to the docs backlog.
