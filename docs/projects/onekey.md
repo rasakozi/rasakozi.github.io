@@ -8,7 +8,7 @@ ONEKEY is a cybersecurity platform that analyzes the firmware of connected devic
 
 ## The starting point
 
-When I joined, the documentation was a single Word-style document. It was hard to search, hard to link to, and hard to keep up to date with a product that ships often.
+When I joined in 2024, the documentation was a single Word-style document. It was hard to search, hard to link to, and hard to keep up to date with a product that ships often.
 
 ## First steps
 

@@ -5,13 +5,13 @@ hide:
 
 # AI workflows
 
-I'm the only technical writer at ONEKEY, and the product ships often. To keep the quality up without slowing down, I turned my own review habits into **Claude skills**: written instructions that Claude follows on every run.
+I'm the only technical writer at ONEKEY, and the product ships often. To keep the quality up without letting the docs fall behind, I turned my own review habits into **Claude skills**: written instructions that Claude follows on every run.
 
-To show them in action, I built Lumen, an invented photo-sharing app. It has a small frontend, where the album toolbar and the sharing settings live, and two published docs pages: *Create an album* and *Export an album*. For its next release, I wrote a new *Share an album* page and a changelog draft, planted mistakes in both, and ran my skills on them.
+To show them in action here, I built Lumen, an invented photo-sharing app. It has a small frontend, where the album toolbar and the sharing settings live, and two published docs pages: *Create an album* and *Export an album*. For its next release, I wrote a new *Share an album* page and a changelog draft, planted mistakes in both, and ran my skills on them.
 
 ## Technical review
 
-Before a docs change goes out, this skill checks every UI label, setting, and value in it against the product code, and points to the line that proves each error. What it can't confirm, it lists as unverified instead of guessing.
+Before a docs change goes out, this skill checks every UI label, setting, and value against the product code, and points to the line that proves each error. What it can't confirm, it lists as unverified instead of guessing.
 
 In Lumen's code, the menu item is labeled **Copy link**, and links expire after 30 days. The draft page got both wrong:
 
@@ -49,9 +49,9 @@ The published Lumen pages use short, task-based titles and plain steps. The draf
 
 ## Changelog
 
-This skill reads the merge requests and tickets in a release and drafts the changelog entry. A second skill then checks every entry against its ticket and the code change behind it, so it names what the customer sees and leaves internal details out.
+This skill reads the merge requests and tickets in a release and drafts the changelog entries. A second skill then checks every entry against its ticket and code change, so it describes what the customer sees and leaves internal details out.
 
-One entry in the draft changelog described the fix from the developer's side, naming internal services and limits:
+One entry in the draft changelog described the fix from a developer's point of view, naming internal services and limits:
 
 <div class="ba" markdown>
 <div class="before" markdown>

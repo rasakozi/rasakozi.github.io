@@ -12,8 +12,6 @@ In-Sight 22.3.0 brought edge learning OCR to EasyBuilder: a new Read tool that r
 
 - **Learned the tool hands-on.** I worked from a pre-release installer and a developer's demo, clicked through every setting, and took my own screenshots.
 - **Wrote the setup steps**: where to find the tool, how to place the search region and the character size box, and when to switch from the pre-trained model to training it yourself.
-- **Explained the character filters**: reading any number of characters of a chosen type, or only text that matches a fixed pattern.
-- **Made the pattern syntax practical** with ready-to-use examples, such as a time in HH:MM:SS format or a serial number that starts with a fixed letter.
 - **Followed up in the next release** by documenting the same tool for the In-Sight spreadsheet (ViDiELRead), which came with its own workflow.
 
 [Read the Read Tool page :lucide-external-link:](https://docs.cognex.com/is2d_2230/web/EN/InSight_EZ/Content/Topics/EZB/read_tool.htm){ .md-button .md-button--primary target="_blank" rel="noopener" }
