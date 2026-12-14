@@ -13,6 +13,7 @@ nav = [
     { "Cognex" = "projects/cognex.md" },
   ] },
   { "AI workflows" = "ai-workflows.md" },
+  { "Work with me" = "work-with-me.md" },
 ]
 
 [project.theme]

@@ -11,7 +11,10 @@ hide:
 
 <p class="tagline">Technical writer creating clear, user-focused documentation for complex products – from cybersecurity software to industrial cameras. I build docs-as-code sites, document APIs, write UI text, and use AI to keep up with fast release cycles without compromising quality.</p>
 
-[Download CV (PDF)](assets/Istvan_Rasa-Kozma_Technical_Writer_CV.pdf){ .md-button .md-button--primary target="_blank" rel="noopener" }
+<p class="tagline"><strong>Available for freelance documentation projects.</strong></p>
+
+[Work with me](work-with-me.md){ .md-button .md-button--primary }
+[Download CV (PDF)](assets/Istvan_Rasa-Kozma_Technical_Writer_CV.pdf){ .md-button target="_blank" rel="noopener" }
 [LinkedIn :fontawesome-brands-linkedin:](https://www.linkedin.com/in/istvan-rasa-kozma-8276b496/){ .md-button target="_blank" rel="noopener" }
 
 </div>
